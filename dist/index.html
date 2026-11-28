@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="オープンチャットで共有した記事を検索できる、Rukoプレミアムの記事ライブラリ。">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#271936">
+  <title>Rukoプレミアム 限定サイト</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./articles.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#page-title" aria-label="Rukoプレミアム トップ">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span>Ruko<span class="brand-accent">Premium</span></span>
+      </a>
+      <a class="header-link" href="#library">記事一覧</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <h1 id="page-title">Rukoプレミアム<br><span>限定サイト</span></h1>
+          <p>オープンチャットで共有した記事を、<br class="desktop-break">キーワードやカテゴリから探せます。</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-orbit"></div>
+          <div class="art-page art-page-back"></div>
+          <div class="art-page art-page-front">
+            <span class="art-bookmark"></span>
+            <span class="art-monogram">R.</span>
+            <span class="art-line"></span>
+            <span class="art-line art-line-short"></span>
+          </div>
+          <span class="art-star">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell library" id="library" aria-labelledby="library-title">
+      <div class="library-heading">
+        <h2 id="library-title">記事を探す</h2>
+        <span class="demo-note" id="demo-note" hidden>サンプル記事を表示中</span>
+      </div>
+
+      <div class="search-controls">
+        <div class="search-field" role="search">
+          <span class="search-icon" aria-hidden="true"></span>
+          <label class="sr-only" for="query">記事を検索</label>
+          <input type="search" id="query" placeholder="タイトル・タグ・キーワードで検索" autocomplete="off">
+          <button class="search-clear" id="clear-query" type="button" aria-label="検索語を消す" hidden>×</button>
+        </div>
+        <div class="sort-field">
+          <label class="sr-only" for="sort">並び順</label>
+          <select id="sort">
+            <option value="newest">新着順</option>
+            <option value="oldest">古い順</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="results-toolbar">
+        <div class="categories" id="categories" role="group" aria-label="カテゴリで絞り込む"></div>
+        <p class="result-count" id="result-count" role="status" aria-live="polite"></p>
+      </div>
+
+      <div class="article-grid" id="article-grid"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <h3 id="empty-title"></h3>
+        <p id="empty-description"></p>
+        <button class="filter-reset" id="reset-filters" type="button">絞り込みを解除</button>
+      </div>
+      <noscript><p class="empty-state">記事一覧を表示するにはJavaScriptを有効にしてください。</p></noscript>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <span>Ruko Premium</span>
+      <a href="#page-title">ページ上部へ</a>
+    </div>
+  </footer>
+
+  <template id="article-template">
+    <article class="article">
+      <a class="article-link" target="_blank" rel="noopener noreferrer">
+        <div class="article-meta">
+          <span class="article-category"></span>
+          <time></time>
+        </div>
+        <h3></h3>
+        <p class="article-description"></p>
+        <ul class="article-tags" aria-label="タグ"></ul>
+        <div class="article-action"><span class="link-icon" aria-hidden="true"></span>記事を開く<span class="sr-only">（新しいタブ）</span></div>
+      </a>
+    </article>
+  </template>
+</body>
+</html>
