@@ -1,0 +1,58 @@
+// 記事の追加・更新はこの配列を編集してください。日付は YYYY-MM-DD 形式です。
+// 実際の記事を追加するときは url を置き換え、sample を削除してください。
+const articles = [
+  {
+    title: "Rukoプレミアムへようこそ",
+    description: "このサイトで読める記事と、オープンチャットで共有する情報についてご紹介します。",
+    category: "お知らせ",
+    date: "2026-11-29",
+    tags: ["はじめに", "メンバー向け"],
+    url: "https://example.com/#welcome",
+    sample: true,
+  },
+  {
+    title: "過去の記事を探すには",
+    description: "検索やカテゴリを使って、過去に共有された記事を見つける手順をまとめました。",
+    category: "ガイド",
+    date: "2026-11-27",
+    tags: ["検索", "使い方"],
+    url: "https://example.com/#search-guide",
+    sample: true,
+  },
+  {
+    title: "今週の振り返り",
+    description: "今週のオープンチャットで話題になったことを、読み返しやすいようにまとめました。",
+    category: "コラム",
+    date: "2026-11-24",
+    tags: ["週間まとめ", "読みもの"],
+    url: "https://example.com/#weekly-review",
+    sample: true,
+  },
+  {
+    title: "最初に読んでおきたい記事まとめ",
+    description: "新しく参加したメンバー向けに、まず読んでおきたい記事をまとめました。",
+    category: "ガイド",
+    date: "2026-11-21",
+    tags: ["はじめに", "記事まとめ"],
+    url: "https://example.com/#getting-started",
+    sample: true,
+  },
+  {
+    title: "11月のお知らせ",
+    description: "11月に共有したお知らせと、今後の記事更新の予定を確認できます。",
+    category: "お知らせ",
+    date: "2026-11-15",
+    tags: ["月間まとめ", "メンバー向け"],
+    url: "https://example.com/#november",
+    sample: true,
+  },
+  {
+    title: "あとで読み返したいリンクの整理術",
+    description: "気になった記事に戻りやすくするための、シンプルなリンク整理のヒントです。",
+    category: "コラム",
+    date: "2026-11-08",
+    tags: ["リンク整理", "読みもの"],
+    url: "https://example.com/#organizing-links",
+    sample: true,
+  },
+];
