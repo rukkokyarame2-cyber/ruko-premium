@@ -2,7 +2,7 @@
 
 オープンチャットで共有した記事を検索・閲覧するためのサイトです。記事のタイトル、紹介文、カテゴリ、タグ、日付を検索でき、カテゴリや掲載日で表示を整理できます。
 
-[Rukoプレミアム 限定サイトを開く](https://ruko-premium.sagano-kirito-com.chatgpt.site/)
+[Rukoプレミアム 限定サイトを開く](https://ruko-premium.ruko-library.chatgpt.site/)
 
 公開サイトの記事一覧は、共有パスワードを入力すると表示されます。実際の記事URLは ChatGPT Sites のソースで更新します。
 
